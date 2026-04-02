@@ -1,17 +1,14 @@
 ---
-
 name: 🐛 Bug Report
 about: Report a bug in Zentrix
 title: "[BUG] "
 labels: bug
 assignees: ''
--------------
+---
 
 ## 🐛 Bug Description
 
 Describe the issue clearly.
-
----
 
 ## 🔁 Steps to Reproduce
 
@@ -20,33 +17,23 @@ Describe the issue clearly.
 3. Enter '...'
 4. See error
 
----
-
 ## ✅ Expected Behavior
 
 What should have happened?
-
----
 
 ## ❌ Actual Behavior
 
 What actually happened?
 
----
-
 ## 📸 Screenshots
 
 Add screenshots if possible.
 
----
-
 ## 💻 Environment
 
-* OS:
-* Browser:
-* Version:
-
----
+- OS:
+- Browser:
+- Version:
 
 ## 📝 Additional Context
 
