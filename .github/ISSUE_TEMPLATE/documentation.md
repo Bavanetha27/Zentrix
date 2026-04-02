@@ -5,7 +5,7 @@ about: Improve or add documentation
 title: "[DOCS] "
 labels: documentation
 assignees: ''
--------------
+---
 
 ## 📄 Documentation Issue
 

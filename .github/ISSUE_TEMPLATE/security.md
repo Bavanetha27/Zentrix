@@ -5,7 +5,7 @@ about: Report a security vulnerability
 title: "[SECURITY] "
 labels: security
 assignees: ''
--------------
+---
 
 ## 🔐 Issue Description
 

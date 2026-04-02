@@ -5,7 +5,7 @@ about: General development task
 title: "[TASK] "
 labels: task
 assignees: ''
--------------
+---
 
 ## 📌 Task Description
 
